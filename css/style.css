@@ -129,6 +129,30 @@ th, td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; }
 .links .icon { width: 16px; height: 16px; border-radius: 3px; transform: rotate(-6deg); }
 .links li:nth-child(even) .icon { transform: rotate(5deg); }
 
+.projects { list-style: none; padding: 0; margin: 0; }
+.projects > li { display: flex; gap: 1rem; align-items: flex-start; }
+.projects > li + li { margin-top: 1.25rem; }
+.projects .app-icon {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 22.5%;
+  border: 1px solid var(--border);
+}
+.projects .repo-icon { padding: 12px; color: var(--fg); background: var(--code-bg); }
+.projects h3 { margin: 0 0 0.3rem; font-size: 1.1rem; }
+.projects p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.projects .platform {
+  margin-left: 0.4rem;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 400;
+  vertical-align: 0.15em;
+}
+
 .timeline {
   list-style: none;
   padding: 0 0 0 1.25rem;
