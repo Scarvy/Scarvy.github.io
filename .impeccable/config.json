@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T03:31:25.497Z",
+        "reason": "Agent: contact links have 20px left padding beside the divider; the mobile rule removes both divider and padding"
+      }
+    ]
+  }
+}
